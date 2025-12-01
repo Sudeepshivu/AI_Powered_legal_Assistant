@@ -1,0 +1,21 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+crewai = "*"
+crewai-tools = "*"
+langchain-community = "*"
+langchain = "*"
+langchain-huggingface = "*"
+langchain-chroma = "*"
+sentence-transformers = "*"
+python-dotenv = "*"
+tavily-python = "*"
+streamlit = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
